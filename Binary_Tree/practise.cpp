@@ -101,7 +101,7 @@ int main(){
 
 //toweer of hanoi
 void tower(int n,char s,char a , char d){
-    if(n==0){
+    if(n==1){
         cout<<s<<"->"<<d<<endl;
         return;
     }
